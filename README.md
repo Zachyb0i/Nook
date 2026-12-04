@@ -1,4 +1,4 @@
-# Nook
+<p align="center"><img src="a28441f5-903a-4813-8d50-cadbbbc838fb.webp" alt="Nook Banner" /></p>
 Safe, parent-curated YouTube app for kids. Hand-pick videos, playlists, and starter shelves, lock into Kid Mode with a 4-digit PIN, and set bedtime timers—zero algorithms or rabbit holes.
 
 # 🪺 Nook — Safe, Parent-Curated YouTube for Kids
